@@ -1,0 +1,6 @@
+id,type,workstream,severity,status,owner,impact_days,path_to_green,target_green_date
+RAID-01,Risk,Data Lineage & Metadata,High,Red,Data Engineering Lead,14,Deploy automated schema-diff checks in CI/CD by Day 5; pair DBAs with PMO daily until green.,2026-12-11
+RAID-02,Issue,Access Controls & Entitlements,High,Amber,IAM & InfoSec Lead,8,Approve role-based access matrix with InfoSec by Day 3; batch-provision pilot user group first.,2026-12-09
+RAID-03,Dependency,Regulatory Reporting Feed,Medium,Amber,Risk & Compliance Lead,6,Lock upstream source mapping spec with Finance & Risk ops; run parallel UAT dry-run.,2026-12-10
+RAID-04,Risk,Data Quality Rules Engine,Low,Green,Data Quality Lead,0,Maintain weekly threshold review; no remediation required.,2026-12-05
+RAID-05,Issue,Vendor Feed Onboarding,High,Red,Integration PM,12,Escalate SLA breach to vendor account lead; execute fallback flat-file ingestion pipeline.,2026-12-14

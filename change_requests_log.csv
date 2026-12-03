@@ -1,0 +1,5 @@
+cr_id,use_case,requested_by,scope_impact,schedule_impact_days,cost_impact_usd,governance_status
+CR-101,UC-01 Customer Master Governance,Compliance Ops,Adds 12 mandatory regulatory attributes,7,18500,Approved - Baseline Updated
+CR-102,UC-02 Credit Risk Data Mart,Model Risk Mgmt,Changes refresh cadence from weekly to daily,10,24000,Pending CAB Escalation
+CR-103,UC-03 Third-Party Vendor Feed,Technology Ops,Replaces legacy SFTP drop with API gateway,-2,-4500,Approved - Baseline Updated
+CR-104,UC-04 Consent Order Audit Trail,Internal Audit,Extends immutable retention window to 7 years,4,9200,Under Impact Review
